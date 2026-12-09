@@ -30567,7 +30567,7 @@
               {
                 "name": "Skitarii Hunter Cohort",
                 "id": "66a8-d10b-deee-fe42",
-                "description": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth.",
+                "description": "In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly **SKITARII INFANTRY/SKITARII MOUNTED/IRONSTRIDER BALLISTARII** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
                 "hidden": false
               }
             ]

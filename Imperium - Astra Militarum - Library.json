@@ -49336,7 +49336,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following unit:\n- **^^Death Riders^^**\n\n*You can attach this model to the above unit even if one **^^Death Rider Squadron Commander^^**, **^^Lord Marshal Dreir^^** or **^^Lord Solar Leontus^^** model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths.*",
+                "$text": "This model can be attached to the following unit:\n- **^^Death Riders^^**\n\n*You can attach this model to the above unit even if one **^^Death Rider Squadron Commander^^**, **^^Lord Marshal Dreir^^** or **^^Lord Solar Leontus^^** model has already been attached to it.*",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

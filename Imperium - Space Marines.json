@@ -87670,7 +87670,7 @@
               {
                 "name": "Legacy of the Angel",
                 "id": "fe54-db84-ea4e-a5be",
-                "description": "Friendly Blood Angels Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "description": "Friendly Adeptus Astartes Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -87821,7 +87821,7 @@
               {
                 "name": "Masters of Shadow",
                 "id": "1869-3566-2284-e685",
-                "description": "Friendly Adeptus Astartes units have Stealth.\n\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\n\nFriendly Aethon Shaan units have the following ability:\n\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1CP..",
+                "description": "In your opponent's Shooting phase, when an enemy unit is **selected to shoot**, friendly **ADEPTUS ASTARTES** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\n\nFriendly Aethon Shaan units have the following ability:\n\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1CP.\n\n\nRestrictions: Your army can include Raven Guard units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -88619,7 +88619,7 @@
               {
                 "name": "New Rule",
                 "id": "fbce-3eac-c3a9-b353",
-                "description": "Each time a friendly ADEPTUS ASTARTES unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n\n▪ If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n  ▪ Re-roll one hit roll.\n  ▪ Re-roll one wound roll.\n  ▪ Re-roll one damage roll.\n▪ Otherwise you can:\n  ▪ Re-roll one hit roll.\n  ▪ Or: Re-roll one wound roll.\n  ▪ Or: Re-roll one damage roll.",
+                "description": "Each time a friendly ADEPTUS ASTARTES unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n\n▪ If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n  ▪ Re-roll one hit roll.\n  ▪ Re-roll one wound roll.\n  ▪ Re-roll one damage roll.\n▪ Otherwise you can:\n  ▪ Re-roll one hit roll.\n  ▪ Or: Re-roll one wound roll.\n  ▪ Or: Re-roll one damage roll.\n\n\nRestrictions: Your army can include Iron Hands units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
