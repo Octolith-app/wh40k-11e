@@ -5416,7 +5416,8 @@
           {"name": "Faction: Ultramarines", "id": "7fdf-0113-f6d4-1f3e", "hidden": false, "primary": false, "targetId": "1a2d-2f00-c054-4dcb"},
           {"name": "Character", "id": "38ed-3dd0-6c4c-7735", "hidden": false, "primary": false, "targetId": "5618-37c5-2431-ea30"},
           {"name": "Support", "id": "0804-6df1-1d78-6aff", "hidden": false, "primary": false, "targetId": "7dcd-7f61-69a7-0294"},
-          {"name": "Tacticus", "id": "1336-334f-ca1c-4606", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"}
+          {"name": "Tacticus", "id": "1336-334f-ca1c-4606", "hidden": false, "primary": false, "targetId": "5179-8ede-45e3-49a2"},
+          {"name": "Imperium", "id": "3619-389d-f080-18f5", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"}
         ],
         "constraints": [{"id": "648d-0353-0da3-6bca", "field": "selections", "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [

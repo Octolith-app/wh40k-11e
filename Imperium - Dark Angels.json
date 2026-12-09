@@ -1754,8 +1754,7 @@
           {"name": "Deep Strike", "id": "7a39-c581-f6b0-607e", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Fights First", "id": "a3f9-fe5-1a53-95ed", "hidden": false, "targetId": "24-c886-e8ba-5a89", "type": "rule"},
           {"name": "Combat Doctrines", "id": "dc3b-b36e-3d07-e7b", "hidden": false, "targetId": "3b76-4053-ece9-6e7d", "type": "rule"},
-          {"name": "Transhuman Strategist", "id": "9c1b-efa7-b132-c8bf", "hidden": false, "targetId": "c6cc-c38c-dfe6-dbb8", "type": "rule"},
-          {"name": "Feel No Pain 4+*", "id": "1cf4-7a71-4134-c57c", "hidden": false, "targetId": "699c-55ed-7fee-65ab", "type": "rule"}
+          {"name": "Transhuman Strategist", "id": "9c1b-efa7-b132-c8bf", "hidden": false, "targetId": "c6cc-c38c-dfe6-dbb8", "type": "rule"}
         ],
         "profiles": [
           {
@@ -1772,7 +1771,7 @@
               {"name": "W", "$text": "16", "typeId": "750a-a2ec-90d3-21fe"},
               {"name": "LD", "$text": "5+", "typeId": "58d2-b879-49c7-43bc"},
               {"name": "OC", "$text": "4", "typeId": "bef7-942a-1a23-59f8"},
-              {"name": "InSv", "$text": "3+", "typeId": "55a7-5b54-c60d-11dc"},
+              {"name": "InSv", "$text": "4+", "typeId": "55a7-5b54-c60d-11dc"},
               {"name": "Base", "$text": "60mm", "typeId": "nr-base-size"}
             ]
           },
@@ -1816,7 +1815,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit's melee attacks can:\n\n\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.",
+                "$text": "While a friendly ^^**Adeptus Astartes**^^ unit is within 6\" of this unit, that unit's melee attacks can:\n\n\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1.",
                 "typeId": "d9a-5fdb-d4de-51a8"
               }
             ]
@@ -1831,7 +1830,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",
+                "$text": "While a friendly ^^**Adeptus Astartes**^^ unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.",
                 "typeId": "d9a-5fdb-d4de-51a8"
               }
             ]
@@ -1843,7 +1842,13 @@
             "page": 41,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "- Attacks that target this unit with a **S** greater than this unit's **T** have -1 to **wound rolls**. \n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           },
           {
             "name": "Dark Angels Bodyguard",
@@ -1855,7 +1860,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this unit is within 3\" of a friendly ^^**Dark Angels Infantry**^^ unit, this unit has Lone Operative.",
+                "$text": "While this unit is within 3\" of a friendly ^^**Adeptus Astartes Infantry**^^ unit, this unit has Lone Operative.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -1873,14 +1878,6 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
-          },
-          {
-            "name": "The Watchers",
-            "id": "6c7e-c758-1a8c-429e",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ],
         "selectionEntries": [
@@ -3593,7 +3590,11 @@
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
-              {"name": "Description", "$text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit has Stealth.", "typeId": "9b8f-694b-e5e-b573"}
+              {
+                "name": "Description",
+                "$text": "While a friendly ^^**Adeptus Astartes**^^ unit is within 6\" of this unit, that unit has Stealth.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
             ]
           },
           {

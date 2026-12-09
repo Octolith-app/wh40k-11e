@@ -1832,13 +1832,17 @@
         ]
       },
       {
-        "name": "Power of the Rosette",
+        "name": "Tactical Leader",
         "id": "45a6-4631-f66e-3ca2",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
         "typeName": "Abilities",
         "characteristics": [
-          {"name": "Description", "$text": "Each time you target this model’s unit with a Stratagem, roll one D6: on a 3+, you gain 1CP.", "typeId": "9b8f-694b-e5e-b573"}
+          {
+            "name": "Description",
+            "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
+            "typeId": "9b8f-694b-e5e-b573"
+          }
         ]
       },
       {
@@ -7367,7 +7371,8 @@
         "infoLinks": [
           {"name": "Assigned Agents", "id": "8f32-427e-2c83-89d8", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Leader", "id": "6e20-77fb-353-40d1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Authority of the Inquisition", "id": "59ba-7984-7233-ab7f", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"}
+          {"name": "Authority of the Inquisition", "id": "59ba-7984-7233-ab7f", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
+          {"name": "Strategic Commander", "id": "3796-f69e-58f2-32f5", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -7683,7 +7688,8 @@
         "infoLinks": [
           {"name": "Assigned Agents", "id": "f1c5-64a2-4d54-9276", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Authority of the Inquisition", "id": "5805-a8ea-bf85-c95b", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
-          {"name": "Leader", "id": "9d3c-500e-8eaa-1527", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "9d3c-500e-8eaa-1527", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "fff6-300e-a923-c369", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -7780,7 +7786,7 @@
             ]
           },
           {
-            "name": "Spy Network",
+            "name": "Tactical Leader",
             "id": "19cd-fd4e-a442-e532",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -7788,7 +7794,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -8027,7 +8033,8 @@
         "infoLinks": [
           {"name": "Assigned Agents", "id": "e19f-bf10-49a6-ce48", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Authority of the Inquisition", "id": "cbc5-b264-4089-b3eb", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
-          {"name": "Leader", "id": "21ec-a2bd-f775-36ee", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "21ec-a2bd-f775-36ee", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "2a1e-ef39-b99f-b0d3", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -8592,7 +8599,8 @@
           {"name": "Assigned Agents", "id": "ad79-2dda-f83b-42b9", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
           {"name": "Authority of the Inquisition", "id": "542f-99af-d250-5688", "hidden": false, "targetId": "730a-dcfd-f2aa-cdd6", "type": "profile"},
           {"name": "Leader", "id": "a2a0-5489-2410-da2f", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Power of the Rosette", "id": "e20-46fe-896a-6a6f", "hidden": false, "targetId": "45a6-4631-f66e-3ca2", "type": "profile"}
+          {"name": "Tactical Leader", "id": "e20-46fe-896a-6a6f", "hidden": false, "targetId": "45a6-4631-f66e-3ca2", "type": "profile"},
+          {"name": "Strategic Commander", "id": "5e9c-ee08-ecea-15ec", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -27367,7 +27375,8 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "fd46-c438-bc82-f757", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Feel No Pain 6+", "id": "5067-bff4-679a-465f", "hidden": false, "targetId": "676c-ecb5-d24d-3540", "type": "rule"}
+          {"name": "Feel No Pain 6+", "id": "5067-bff4-679a-465f", "hidden": false, "targetId": "676c-ecb5-d24d-3540", "type": "rule"},
+          {"name": "Strategic Commander", "id": "d855-710e-b144-78bc", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -27640,7 +27649,10 @@
             "type": "selectionEntryGroup"
           }
         ],
-        "infoLinks": [{"name": "Leader", "id": "d899-ff9d-6071-010e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}],
+        "infoLinks": [
+          {"name": "Leader", "id": "d899-ff9d-6071-010e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "fbc1-a839-6138-c60a", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
+        ],
         "modifierGroups": [
           {
             "comment": "Crusade modifiers",
@@ -33032,7 +33044,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "6\""}]
           },
-          {"name": "Assigned Agents", "id": "d739-cfef-e8ba-f176", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"}
+          {"name": "Assigned Agents", "id": "d739-cfef-e8ba-f176", "hidden": false, "targetId": "58c1-ec7a-74f5-26b9", "type": "rule"},
+          {"name": "Strategic Commander", "id": "25ed-e63e-7d9f-f7a0", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {

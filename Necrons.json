@@ -1674,7 +1674,7 @@
         "characteristics": [{"name": "Description", "$text": "This model cannot be your WARLORD.", "typeId": "9b8f-694b-e5e-b573"}]
       },
       {
-        "name": "My Will Be Done",
+        "name": "Tactical Leader",
         "id": "95f2-8c65-7342-354d",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -1682,7 +1682,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -1770,13 +1770,13 @@
       {
         "name": "Reanimation Protocols",
         "id": "a511-d9ca-17d0-42c5",
-        "description": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols: \n- When a unit’s Reanimation Protocols activate, that unit heals D3 wounds.",
+        "description": "If your Army Faction is **NECRONS**, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols: \n- When a unit’s Reanimation Protocols activate, that unit **heals** D3 wounds.",
         "hidden": false
       },
       {
         "name": "Annihilation Protocol",
         "id": "cb2f-c68b-f66e-93ae",
-        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
+        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.\n\nFriendly **NEKROSOR AMMENTAR** models have **Strategic Commander**.",
         "hidden": false
       },
       {
@@ -1818,7 +1818,7 @@
       {
         "name": "Cold Fervour",
         "id": "6033-8abb-9299-a5dc",
-        "description": "- Add 2 to the Strength characteristic of weapons equipped by ^^**Destroyer Cult^^** models from your army. \n- The first time each turn that a ^^**Destroyer Cult^^** unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**Necrons^^** models (excluding ^^**Destroyer Cult, Monster^^** and ^^**Titanic^^** models).",
+        "description": "- Add 2 to the Strength characteristic of weapons equipped by ^^**Destroyer Cult^^** models from your army. \n- The first time each turn that a ^^**Destroyer Cult^^** unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**Necrons^^** models (excluding ^^**Destroyer Cult, Monster^^** and ^^**Titanic^^** models).\n\nFriendly **NEKROSOR AMMENTAR** models have **Strategic Commander**.",
         "hidden": false
       },
       {
@@ -2415,7 +2415,8 @@
         "infoLinks": [
           {"name": "Reanimation Protocols", "id": "7f82-50f6-ef12-62a7", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
           {"name": "Leader", "id": "9ce4-7376-83f8-cfb8", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Detachment Rules", "id": "4fca-8136-8318-9f9e", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"}
+          {"name": "Detachment Rules", "id": "4fca-8136-8318-9f9e", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
+          {"name": "Strategic Commander", "id": "8c8c-cb9e-a5d3-23b8", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -2427,12 +2428,18 @@
             "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: IMMORTALS, LYCHGUARD, NECRON WARRIORS", "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
-            "name": "Grand Strategist",
+            "name": "Tactical Leader",
             "id": "2547-8479-5963-9153",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           },
           {
             "name": "Lord of the Storm",
@@ -3446,7 +3453,8 @@
         "infoLinks": [
           {"name": "Leader", "id": "7b5b-6ad4-9e08-f4e9", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Detachment Rules", "id": "1340-842-4223-5c19", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
-          {"name": "Reanimation Protocols", "id": "65d0-6517-761-8d48", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
+          {"name": "Reanimation Protocols", "id": "65d0-6517-761-8d48", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
+          {"name": "Strategic Commander", "id": "c151-4527-ba30-69e6", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -5298,7 +5306,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": 1}]
-          }
+          },
+          {"name": "Strategic Commander", "id": "29d2-d10f-4955-da31", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -5818,7 +5827,7 @@
         "infoLinks": [
           {"name": "Detachment Rules", "id": "5fde-9e66-380-1aed", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
           {"name": "Reanimation Protocols", "id": "e5c5-9468-2f96-e54b", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "My Will Be Done", "id": "2c2f-0ed2-3e0e-1b0d", "hidden": false, "targetId": "95f2-8c65-7342-354d", "type": "profile"},
+          {"name": "Tactical Leader", "id": "2c2f-0ed2-3e0e-1b0d", "hidden": false, "targetId": "95f2-8c65-7342-354d", "type": "profile"},
           {
             "name": "Leader",
             "id": "26e8-dad1-ac3f-4b26",
@@ -5857,7 +5866,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "Strategic Commander", "id": "000b-3372-743e-f656", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -16383,7 +16393,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time you select a target for this model’s twin tesla destructor, roll one D6 for the target unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
+                "$text": "In your Shooting phase, after this model has shot, select up to one enemy unit hit by an attack made by this model's Twin Tesla Destructor this phase. Roll one D6 for that enemy unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -20821,7 +20831,8 @@
         ],
         "infoLinks": [
           {"name": "Detachment Rules", "id": "dc4e-dd7a-33cf-a1c2", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
-          {"name": "Reanimation Protocols", "id": "fbd0-1de0-3066-5d83", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"}
+          {"name": "Reanimation Protocols", "id": "fbd0-1de0-3066-5d83", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
+          {"name": "Strategic Commander", "id": "d1f8-90d0-71b7-d057", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -24125,7 +24136,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "Strategic Commander", "id": "6cb1-a9b3-6381-b0c5", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {

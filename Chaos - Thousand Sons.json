@@ -4176,7 +4176,7 @@
                   {
                     "name": "Flow of Magic",
                     "id": "9fa6-3c29-04b1-b428",
-                    "description": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows: \n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic. \n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic. \n\n\nEach time a Thousand Sons model from your army makes a Psychic Attack, re‑roll a Wound roll of 1. If such a model is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
+                    "description": "Certain areas of the battlefield are within your army’s Flow of Magic, as follows: \n- Your deployment zone is always within your army’s Flow of Magic.\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Flow of Magic. \n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Flow of Magic. \n\n\nEach time a Thousand Sons model from your army makes a Psychic Attack, re‑roll a Wound roll of 1. If a Thousand Sons model (excluding **VEHICLE** models) is wholly within your army’s Flow of Magic, each time it makes a Psychic Attack, add 1 to the Wound roll instead.",
                     "hidden": false
                   }
                 ]
@@ -4539,7 +4539,8 @@
         "infoLinks": [
           {"name": "Leader", "id": "10a3-0a5d-6d3a-a57e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Mortal Sorcery (Aura)", "id": "da19-4ab4-da0e-ca3f", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "234d-4eb0-91dc-0351", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "234d-4eb0-91dc-0351", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {"name": "Strategic Commander", "id": "f598-67bc-f19e-2c31", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -7757,7 +7758,8 @@
         "infoLinks": [
           {"name": "Leader", "id": "af3a-f886-70a8-2d1a", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Mortal Sorcery (Aura)", "id": "b15e-7433-b1b8-3b0e", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "4e9d-2d84-3ff4-9793", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "4e9d-2d84-3ff4-9793", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {"name": "Strategic Commander", "id": "a963-43e8-1554-7229", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -8377,7 +8379,8 @@
         "infoLinks": [
           {"name": "Leader", "id": "3d03-c8aa-166f-b54e", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Mortal Sorcery (Aura)", "id": "14ba-ebb6-ac1d-8f75", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "00a2-63de-f380-370a", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "00a2-63de-f380-370a", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {"name": "Strategic Commander", "id": "8a82-a478-dc0f-8ad8", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -11418,7 +11421,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Mortal Sorcery (Aura)", "id": "b786-6994-219e-bc99", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "a996-9d16-8412-dde1", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "a996-9d16-8412-dde1", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {"name": "Strategic Commander", "id": "cee0-7598-37dc-12a1", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -15604,7 +15608,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Mortal Sorcery (Aura)", "id": "40e1-9d5a-82f7-e4be", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
-          {"name": "Cabal of Sorcerers", "id": "c26e-f18a-b5e2-1f28", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"}
+          {"name": "Cabal of Sorcerers", "id": "c26e-f18a-b5e2-1f28", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
+          {"name": "Strategic Commander", "id": "134a-bd4d-68db-31c9", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -15793,7 +15798,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**Thousand Sons Infantry^^** unit is within 6\" of this model, models in that unit have the Stealth ability.",
+                "$text": "While a friendly **THOUSAND SONS INFANTRY** unit is within 6\" of this unit, that unit is **shrouded**: \n- When an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that enemy unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16113,7 +16118,8 @@
           },
           {"name": "Mortal Sorcery (Aura)", "id": "c1fa-16e9-219d-9c5e", "hidden": false, "targetId": "a4ad-ef25-1ec4-4b1f", "type": "profile"},
           {"name": "Cabal of Sorcerers", "id": "46c9-c498-fcb4-a12b", "hidden": false, "targetId": "b280-6105-5358-ba2e", "type": "rule"},
-          {"name": "Deep Strike", "id": "9baf-7fd1-ecb4-adbc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "9baf-7fd1-ecb4-adbc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Strategic Commander", "id": "9675-d104-8589-d5b8", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -23803,7 +23809,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can target this unit with the Counteroffensive stratagem, regardless of any other uses of that stratagem this phase. If you do: \n- That use is ‑1 CP. \n- That use does not prevent any uses of that stratagem on other units this phase.'",
+                "$text": "When you use the **Fire Overwatch/Counteroffensive stratagem**, if you target this unit with that **stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -24545,7 +24551,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: \n- Place this unit in strategic reserves. \n- This unit has Deep Strike until the start of your next Shooting phase. \n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
+                    "$text": "**THOUSAND SONS** model only. (Once per battle, per army) In your Command phase, if this unit is **unengaged**, you can use this ability. If you do: \n- If this unit is on the battlefield, place this unit in strategic reserves. \n- This unit has Deep Strike until the start of your next Shooting phase. \n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

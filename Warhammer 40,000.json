@@ -2448,7 +2448,7 @@
       {
         "name": "Ignores Cover",
         "id": "4640-43e7-30b-215a",
-        "description": "Each time an attack is made with an **[IGNORES COVER]** weapon, the target cannot have the **benefit of cover** against that attack (13.08), including from rules that give a model or unit the **benefit of cover** (e.g. **Stealth**).",
+        "description": "When an **[IGNORES COVER]** attack targets a unit: \n- If that unit has **Stealth**, **[IGNORES COVER]** has no effect. \n- Otherwise, that unit cannot have the **benefit of cover** against that attack (13.08), including from other rules that give a model or unit the **benefit of cover**.",
         "hidden": false,
         "page": 25,
         "publicationId": "48fc-15aa-b307-9443",
@@ -2523,7 +2523,7 @@
       {
         "name": "Super-Heavy Walker",
         "id": "5e13-1624-d280-418d",
-        "description": "Each time a unit with this ability makes a **normal**, **advance** or **fall-back move**: \n- Models in that unit can move through models (including **MONSTER/VEHICLE** models, but excluding **TITANIC** models) and can move horizontally through sections of **terrain features** that are 4\" or less in height. \n- Before moving that unit, you can select for all models in that unit to have the **MOBILE** keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit is battle-shocked. \n***Designer’s Note:** Gaining the **MOBILE** keyword for the duration of a move will enable models in that unit to move horizontally through **dense terrain features** (13.06).*\n",
+        "description": "Each time a unit with this ability makes a **normal**, **advance** or **fall-back move**: \n- Models in that unit can move through enemy models (including **MONSTER/VEHICLE** models, but excluding **TITANIC** models) and can move horizontally through sections of **terrain features** that are 4\" or less in height. \n- Before moving that unit, you can select for all models in that unit to have the **MOBILE** keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 **mortal wounds**. \n***Designer’s Note:** Gaining the **MOBILE** keyword for the duration of a move will enable models in that unit to move horizontally through **dense terrain features** (13.06).*",
         "hidden": false
       },
       {
@@ -2738,6 +2738,12 @@
         "name": "Damaged",
         "id": "c68c-a968-354f-bb99",
         "description": "This ability always takes the form **Damaged X**. While a model's remaining wounds are equal to or less than **X**, that model is **damaged**:\n- While a model is **damaged**, that model's attacks have -1 to **hit rolls**.",
+        "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "7184-bf19-9c29-7947",
+        "description": "At the start of the battle round, if a model with this ability is your **WARLORD**, gain 1CP.",
         "hidden": false
       }
     ],

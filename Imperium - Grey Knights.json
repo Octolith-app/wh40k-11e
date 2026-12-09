@@ -230,7 +230,7 @@
     ],
     "sharedProfiles": [
       {
-        "name": "Warrior Strategist",
+        "name": "Tactical Leader",
         "id": "cb03-8115-df85-19ac",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -238,7 +238,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -3575,7 +3575,8 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "e09e-913c-8134-757b", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "d946-7c6-9030-b5d7", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Gate of Infinity", "id": "da48-4b10-c657-533e", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"}
+          {"name": "Gate of Infinity", "id": "da48-4b10-c657-533e", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
+          {"name": "Strategic Commander", "id": "18d7-8ebe-5240-94b0", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3892,8 +3893,9 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "14-5133-4c03-b851", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "2626-7524-ad0a-4a47", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Warrior Strategist", "id": "2b7b-2f15-5798-f6e3", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
-          {"name": "Gate of Infinity", "id": "a6ea-add8-13fd-a179", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"}
+          {"name": "Tactical Leader", "id": "2b7b-2f15-5798-f6e3", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
+          {"name": "Gate of Infinity", "id": "a6ea-add8-13fd-a179", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
+          {"name": "Strategic Commander", "id": "2386-4273-a3a0-240f", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4272,7 +4274,8 @@
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "26c6-e1c5-92d6-34bd", "hidden": false, "targetId": "abf6-e340-d8e8-5486", "type": "profile"},
           {"name": "Gate of Infinity", "id": "2094-53e6-f1d8-82fc", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
-          {"name": "Warrior Strategist", "id": "ddc4-b362-78bd-b163", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"}
+          {"name": "Warrior Strategist", "id": "ddc4-b362-78bd-b163", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
+          {"name": "Strategic Commander", "id": "8dc4-92ae-040e-6463", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4694,7 +4697,8 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "4369-e175-5ac5-231b", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Leader", "id": "5034-3b66-4628-9ee0", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Gate of Infinity", "id": "2857-22f3-c3ce-fb64", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"}
+          {"name": "Gate of Infinity", "id": "2857-22f3-c3ce-fb64", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
+          {"name": "Strategic Commander", "id": "9b17-e76a-e4f4-fc75", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {

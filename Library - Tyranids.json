@@ -142,7 +142,7 @@
         ]
       },
       {
-        "name": "Will of the Hive Mind",
+        "name": "Tactical Leader",
         "id": "13-98c1-d481-eb95",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -150,7 +150,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one model from your army with this ability can use it when a friendly **TYRANIDS** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -346,7 +346,8 @@
           {"name": "Deep Strike", "id": "b12e-7b6d-4af8-4757", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Shadow in the Warp", "id": "d052-102a-fd71-ef99", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "52e5-4e0d-4d0e-572c", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Will of the Hive Mind", "id": "edb4-b975-82dc-c551", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"}
+          {"name": "Will of the Hive Mind", "id": "edb4-b975-82dc-c551", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"},
+          {"name": "Strategic Commander", "id": "22cf-9651-ff88-a127", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -6291,12 +6292,12 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "D6+1", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -6323,12 +6324,12 @@
             "typeName": "Ranged Weapons",
             "characteristics": [
               {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-              {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+              {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-              {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-              {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+              {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+              {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+              {"name": "Keywords", "$text": "-", "typeId": "7f1b-8591-2fcf-d01c"}
             ]
           }
         ]
@@ -9340,7 +9341,7 @@
                 ]
               },
               {
-                "name": "Null Nodules",
+                "name": "Enhanced Senses",
                 "id": "a871-eedb-51f1-d830",
                 "collective": false,
                 "hidden": false,
@@ -9407,18 +9408,12 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Null Nodules",
+                    "name": "Enhanced Senses",
                     "id": "9ea8-c4dd-d536-1929",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "$text": "**^^Tyranids Monster^^** only. Once per battle, when a Psychic Attack is allocated to the bearer, it can use this ability. If it does, until the end of the phase, the bearer has the Feel No Pain 5+ ability against Psychic Attacks.",
-                        "typeId": "9b8f-694b-e5e-b573"
-                      }
-                    ]
+                    "characteristics": [{"name": "Description", "$text": "**CARNIFEXES** unit only. This unit has +1 **BS**.", "typeId": "9b8f-694b-e5e-b573"}]
                   }
                 ]
               },
@@ -9575,7 +9570,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Tyranids Monster^^** only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 3+, do not remove it from play. It can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                        "$text": "**TYRANIDS MONSTER** model only. If the bearer is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. It can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -14809,7 +14804,13 @@
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
                     "typeName": "Abilities",
-                    "characteristics": [{"name": "Description", "$text": "**PATRIARCH** model only. This unit’s attacks can re‑roll **wound rolls** of 1.", "typeId": "9b8f-694b-e5e-b573"}]
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "$text": "**PATRIARCH** model only. This unit’s attacks can: \n- Re-roll **hit rolls** of 1. \n- Re-roll **wound rolls** of 1.",
+                        "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
                   }
                 ]
               }
@@ -17760,7 +17761,7 @@
               {
                 "name": "Hypermorphic Fury",
                 "id": "0a4d-88d1-161e-213b",
-                "description": "Add 1 to Charge rolls made for **^^Aberrants^^**, **^^Biophagus^^** and **^^Purestrain Genestealers^^** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by the models in that unit.",
+                "description": "Add 1 to Charge rolls made for **Aberrants**, **Biophagus** and **Purestrain Genestealers** units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit’s melee attacks have **[SUSTAINED HITS 1]**.",
                 "hidden": false
               }
             ]

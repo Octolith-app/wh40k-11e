@@ -402,7 +402,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
           },
-          {"name": "Lone Operative", "id": "0583-ed31-4145-7a1e", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"}
+          {"name": "Lone Operative", "id": "0583-ed31-4145-7a1e", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
+          {"name": "Strategic Commander", "id": "c012-f9f2-00bc-3244", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -631,7 +632,8 @@
             "targetId": "b68a-5ded-65ac-98c",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
-          }
+          },
+          {"name": "Strategic Commander", "id": "2dd8-22f8-1968-890f", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -983,7 +985,8 @@
               },
               {"field": "name", "type": "append", "value": "6\""}
             ]
-          }
+          },
+          {"name": "Strategic Commander", "id": "f112-bdaf-79e2-67a0", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -2953,7 +2956,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Thrill Seekers", "id": "b68c-27d6-00e2-5277", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"}
+          {"name": "Thrill Seekers", "id": "b68c-27d6-00e2-5277", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"},
+          {"name": "Strategic Commander", "id": "16d1-fae3-13fb-1e68", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -3400,7 +3404,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Thrill Seekers", "id": "3c13-f5e5-b73b-d7f4", "hidden": false, "targetId": "1674-23e6-eacf-9624", "type": "rule"},
-          {"name": "Deep Strike", "id": "7f25-4c6d-39a4-2b3a", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "7f25-4c6d-39a4-2b3a", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Strategic Commander", "id": "e04e-96ee-953d-707b", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {

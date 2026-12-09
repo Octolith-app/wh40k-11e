@@ -1789,7 +1789,8 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "faf0-e5a0-4a1c-6f22", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
+          {"name": "Baffling Data Screed", "id": "faf0-e5a0-4a1c-6f22", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
+          {"name": "Strategic Commander", "id": "7f0d-4038-794d-07f9", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -12904,7 +12905,8 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "a40f-594b-5b85-879d", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
+          {"name": "Baffling Data Screed", "id": "a40f-594b-5b85-879d", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
+          {"name": "Strategic Commander", "id": "f6e1-8a25-6f0e-d27f", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -14051,7 +14053,8 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "f28f-f6a0-48f7-75ad", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
+          {"name": "Baffling Data Screed", "id": "f28f-f6a0-48f7-75ad", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
+          {"name": "Strategic Commander", "id": "5cd3-3435-c2dd-bf7d", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -22165,7 +22168,8 @@
               }
             ]
           },
-          {"name": "Baffling Data Screed", "id": "6111-ff4e-0617-324f", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"}
+          {"name": "Baffling Data Screed", "id": "6111-ff4e-0617-324f", "hidden": false, "targetId": "2645-89b9-6b5a-b032", "type": "profile"},
+          {"name": "Strategic Commander", "id": "de20-95a5-26f8-39ed", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {

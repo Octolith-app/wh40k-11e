@@ -4378,7 +4378,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Nurgle's Gift (Aura)", "id": "8a8-9010-3dbb-9c5b", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
+          {"name": "Nurgle's Gift (Aura)", "id": "8a8-9010-3dbb-9c5b", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
+          {"name": "Strategic Commander", "id": "127d-4e98-5da3-e6c7", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -4545,7 +4546,7 @@
             ]
           },
           {
-            "name": "Fevered Strategist",
+            "name": "Tactical Leader",
             "id": "0f8a-2008-862e-8af6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -4553,7 +4554,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per Battle Round, one model from your army with this ability can use it when a friendly ^^**Death Guard^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4712,7 +4713,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Nurgle's Gift (Aura)", "id": "314-90e6-366c-bf66", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
-          {"name": "Deep Strike", "id": "96e0-a037-7586-63c9", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "96e0-a037-7586-63c9", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Strategic Commander", "id": "54ad-fcca-41a6-9a32", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -5038,7 +5040,8 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "a479-83fd-f742-47b4", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Deep Strike", "id": "3fa1-1c61-8d3d-7417", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "fab3-4597-8608-e9d4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "fab3-4597-8608-e9d4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "2cb3-e97f-3a4f-3327", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -6773,7 +6776,8 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "ba99-1167-43aa-b571", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Deep Strike", "id": "49-6391-66a7-31d4", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "663e-1092-1749-4810", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "663e-1092-1749-4810", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "1a97-5767-8b64-a4f4", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -7208,7 +7212,8 @@
         "infoLinks": [
           {"name": "Nurgle's Gift (Aura)", "id": "baf7-1281-3eba-e637", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
           {"name": "Deep Strike", "id": "f205-3837-632d-c4be", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Leader", "id": "88bc-314-dfba-6c1f", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "88bc-314-dfba-6c1f", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "ce76-2a28-94f4-5800", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -7412,7 +7417,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
+                "$text": "(Once per battle, per unit) When a friendly model with this ability is **destroyed**, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -20530,7 +20535,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "5+"}]
           },
-          {"name": "Deep Strike", "id": "cbdc-3975-fcbe-7869", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "cbdc-3975-fcbe-7869", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Strategic Commander", "id": "90cb-fb56-348c-016d", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -24871,7 +24877,8 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "5719-1fb3-c846-6cb5", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Nurgle's Gift (Aura)", "id": "845a-110a-828b-a411", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"}
+          {"name": "Nurgle's Gift (Aura)", "id": "845a-110a-828b-a411", "hidden": false, "targetId": "ea42-7d15-fd81-73d6", "type": "rule"},
+          {"name": "Strategic Commander", "id": "040b-5d7b-9e78-4382", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {

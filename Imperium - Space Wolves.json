@@ -964,7 +964,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Space Wolves**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
+                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Adeptus Astartes**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17688,7 +17688,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Friendly Space Wolves units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls.",
+                "$text": "Friendly Adeptus Astartes units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21764,7 +21764,7 @@
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
               {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
               {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
-              {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+              {"name": "S", "$text": "5", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}

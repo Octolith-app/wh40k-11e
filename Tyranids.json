@@ -492,7 +492,8 @@
           },
           {"name": "Shadow in the Warp", "id": "7300-fb6b-da38-8f07", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "1b95-16c8-e173-49d", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Damaged: 1-5 Wounds Remaining", "id": "b482-7059-4d45-669e", "hidden": false, "targetId": "384f-e5ff-31a2-1295", "type": "profile"}
+          {"name": "Damaged: 1-5 Wounds Remaining", "id": "b482-7059-4d45-669e", "hidden": false, "targetId": "384f-e5ff-31a2-1295", "type": "profile"},
+          {"name": "Strategic Commander", "id": "cc9a-57b5-adab-d5c0", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -969,7 +970,8 @@
           {"name": "Shadow in the Warp", "id": "da26-aec0-ce49-9117", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "d127-3b0d-807d-155", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
           {"name": "Lord of Deceit (Aura)", "id": "66fb-740a-84ad-e491", "hidden": true, "targetId": "8332-466b-a51f-63ab", "type": "profile"},
-          {"name": "Leader", "id": "5ad4-f334-918e-d9b1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "5ad4-f334-918e-d9b1", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "9b72-5585-b77b-6415", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -1004,12 +1006,18 @@
             ]
           },
           {
-            "name": "Hive Commander",
+            "name": "Tactical Leader",
             "id": "ba65-9542-51dd-8200",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           },
           {
             "name": "Malign Presence (Aura)",
@@ -1551,7 +1559,7 @@
                       {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                       {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                       {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
-                      {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
+                      {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
                       {"name": "Keywords", "$text": "Devastating Wounds, Twin-linked", "typeId": "893f-9000-ccf7-648e"}
                     ]
                   }
@@ -1739,7 +1747,7 @@
                 "characteristics": [
                   {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                   {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
-                  {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                  {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                   {"name": "S", "$text": "14", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
                   {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
@@ -1755,10 +1763,10 @@
                 "characteristics": [
                   {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                   {"name": "A", "$text": "12", "typeId": "2337-daa1-6682-b110"},
-                  {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
+                  {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
                   {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                   {"name": "AP", "$text": "-1", "typeId": "41a0-1301-112a-e2f2"},
-                  {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
+                  {"name": "D", "$text": "2", "typeId": "3254-9fe6-d824-513e"},
                   {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
                 ]
               }
@@ -7303,7 +7311,13 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While a friendly **TYRANIDS** unit is within 6\" of this unit, that unit is **shrouded**: \n- While a unit is **shrouded**, when an enemy unit is **selected to shoot**, friendly **shrouded** units more than 12\" from that enemy unit have **Stealth** until that unit has shot.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -8720,7 +8734,7 @@
                       {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
                       {"name": "A", "$text": "D6+3", "typeId": "3bb-c35f-f54-fb08"},
                       {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                      {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
+                      {"name": "S", "$text": "10", "typeId": "2229-f494-25db-c5d3"},
                       {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
                       {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
                       {"name": "Keywords", "$text": "Blast, Heavy", "typeId": "7f1b-8591-2fcf-d01c"}
@@ -9591,7 +9605,7 @@
                                 "characteristics": [
                                   {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                                   {"name": "A", "$text": "6", "typeId": "2337-daa1-6682-b110"},
-                                  {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                                  {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                                   {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
                                   {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                                   {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
@@ -9677,12 +9691,12 @@
                                 "typeName": "Ranged Weapons",
                                 "characteristics": [
                                   {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                                  {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
                                   {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                                  {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
-                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                                  {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                                  {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                                  {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                                  {"name": "Keywords", "$text": "-", "typeId": "7f1b-8591-2fcf-d01c"}
                                 ]
                               }
                             ]
@@ -9706,12 +9720,12 @@
                                 "typeName": "Ranged Weapons",
                                 "characteristics": [
                                   {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                                  {"name": "A", "$text": "D6+1", "typeId": "3bb-c35f-f54-fb08"},
+                                  {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
                                   {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                                  {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
-                                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                                  {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                                  {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                                   {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                                  {"name": "Keywords", "$text": "Blast", "typeId": "7f1b-8591-2fcf-d01c"}
+                                  {"name": "Keywords", "$text": "Blast 2", "typeId": "7f1b-8591-2fcf-d01c"}
                                 ]
                               }
                             ]
@@ -9736,7 +9750,7 @@
                                 "characteristics": [
                                   {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                                   {"name": "A", "$text": "2", "typeId": "2337-daa1-6682-b110"},
-                                  {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+                                  {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
                                   {"name": "S", "$text": "9", "typeId": "ab33-d393-96ce-ccba"},
                                   {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                                   {"name": "D", "$text": "3", "typeId": "3254-9fe6-d824-513e"},
@@ -9821,7 +9835,7 @@
             "characteristics": [
               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
               {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
-              {"name": "WS", "$text": "4+", "typeId": "95d1-95f-45b4-11d6"},
+              {"name": "WS", "$text": "3+", "typeId": "95d1-95f-45b4-11d6"},
               {"name": "S", "$text": "12", "typeId": "ab33-d393-96ce-ccba"},
               {"name": "AP", "$text": "-3", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "D6+1", "typeId": "3254-9fe6-d824-513e"},
@@ -11736,12 +11750,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D6+1", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "2+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "7", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "A", "$text": "4", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "8", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "2", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "Keywords", "$text": "Blast 2, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -11769,12 +11783,12 @@
                         "typeName": "Ranged Weapons",
                         "characteristics": [
                           {"name": "Range", "$text": "36\"", "typeId": "9896-9419-16a1-92fc"},
-                          {"name": "A", "$text": "D3", "typeId": "3bb-c35f-f54-fb08"},
-                          {"name": "BS", "$text": "3+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "9", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "-2", "typeId": "9ead-8a10-520-de15"},
-                          {"name": "D", "$text": "3", "typeId": "a354-c1c8-a745-f9e3"},
-                          {"name": "Keywords", "$text": "Blast, Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
+                          {"name": "A", "$text": "2", "typeId": "3bb-c35f-f54-fb08"},
+                          {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
+                          {"name": "S", "$text": "12", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-3", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "D", "$text": "D3+3", "typeId": "a354-c1c8-a745-f9e3"},
+                          {"name": "Keywords", "$text": "Twin-linked", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
                       }
                     ]
@@ -14700,7 +14714,7 @@
                               {"name": "Range", "$text": "Melee", "typeId": "914c-b413-91e3-a132"},
                               {"name": "A", "$text": "4", "typeId": "2337-daa1-6682-b110"},
                               {"name": "WS", "$text": "2+", "typeId": "95d1-95f-45b4-11d6"},
-                              {"name": "S", "$text": "4", "typeId": "ab33-d393-96ce-ccba"},
+                              {"name": "S", "$text": "6", "typeId": "ab33-d393-96ce-ccba"},
                               {"name": "AP", "$text": "-2", "typeId": "41a0-1301-112a-e2f2"},
                               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
                               {"name": "Keywords", "$text": "", "typeId": "893f-9000-ccf7-648e"}
@@ -16904,8 +16918,9 @@
           },
           {"name": "Shadow in the Warp", "id": "fda-4228-90fc-4631", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "91fc-ae63-809d-8c5a", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Will of the Hive Mind", "id": "66ae-5330-e14a-6f07", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"},
-          {"name": "Leader", "id": "ca22-f570-1167-42b4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Tactical Leader", "id": "66ae-5330-e14a-6f07", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"},
+          {"name": "Leader", "id": "ca22-f570-1167-42b4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "aa2d-a38a-466a-4ac1", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {

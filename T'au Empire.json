@@ -713,7 +713,7 @@
         ]
       },
       {
-        "name": "War Leader",
+        "name": "Tactical Leader",
         "id": "f42-3984-7ed8-157",
         "hidden": false,
         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -721,7 +721,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+            "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ]
@@ -1016,7 +1016,8 @@
           {"name": "Infiltrators", "id": "def6-ee0e-3340-cfd7", "hidden": false, "targetId": "c05d-f4c3-f091-4938", "type": "rule"},
           {"name": "Lone Operative", "id": "30b0-b00c-9536-d7e7", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "2bd0-da75-5958-6f3", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
-          {"name": "For The Greater Good", "id": "2a80-4ea2-fc93-5757", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"}
+          {"name": "For The Greater Good", "id": "2a80-4ea2-fc93-5757", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
+          {"name": "Strategic Commander", "id": "e958-f8cc-8308-5f26", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -1321,7 +1322,8 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "9fdd-c9a3-b984-5cc1", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "For The Greater Good", "id": "e8c8-744b-8bcb-456f", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "Leader", "id": "2863-ea2-577e-4133", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "2863-ea2-577e-4133", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "67f6-9d35-5820-4207", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -1485,7 +1487,7 @@
             ]
           },
           {
-            "name": "Puretide's Teachings",
+            "name": "Tactical Leader",
             "id": "49a3-e55-9ec9-32fd",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -1493,7 +1495,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one unit from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2376,7 +2378,8 @@
         "infoLinks": [
           {"name": "Deep Strike", "id": "1bfe-9987-6e7c-2056", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "For The Greater Good", "id": "3488-60ca-b08c-1f5d", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
-          {"name": "Leader", "id": "efa8-13db-ca32-675", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "efa8-13db-ca32-675", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "05fe-153e-0691-7701", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -2971,7 +2974,8 @@
           {"name": "Deep Strike", "id": "f2a1-5438-f96f-f7e2", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "For The Greater Good", "id": "15e6-7688-2047-a6bd", "hidden": false, "targetId": "eeb6-c42-48f7-cc21", "type": "rule"},
           {"name": "Leader", "id": "7755-9139-14a-51d4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Assault", "id": "830c-d142-e571-4f24", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"}
+          {"name": "Assault", "id": "830c-d142-e571-4f24", "hidden": false, "targetId": "fc8a-8c24-bae9-cc1c", "type": "rule"},
+          {"name": "Strategic Commander", "id": "b1e1-4d4e-dead-4857", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -30483,7 +30487,7 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "7\""}]
           },
-          {"name": "War Leader", "id": "b7a2-94c8-3f5a-4fd1", "hidden": false, "targetId": "f42-3984-7ed8-157", "type": "profile"},
+          {"name": "Tactical Leader", "id": "b7a2-94c8-3f5a-4fd1", "hidden": false, "targetId": "f42-3984-7ed8-157", "type": "profile"},
           {"name": "Stealth", "id": "3a8a-17d-391c-75a6", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
           {"name": "Leader", "id": "c9e0-691d-c09f-8e33", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {
@@ -39115,7 +39119,7 @@
               {
                 "name": "Integrated Command Structure",
                 "id": "eb32-1926-a607-c01c",
-                "description": "Friendly **KROOT/VESPID STINGWINGS** units have the Harnessed Alien Instincts ability.\n\nFriendly **GHOSTKEEL BATTLESUIT/STEALTH BATTLESUITS** units have the Localised Stealth Projectors (Aura) ability\n\nThis **detachment** has the **AUXILIARIES** tag and cannot be taken with another **AUXILIARIES detachment**.",
+                "description": "Friendly **KROOT/VESPID STINGWINGS** units have the following ability: \n**Harnessed Alien Instincts:** In your Shooting phase, this unit can select one **visible** enemy unit within 24\". That enemy unit is **prey-marked**: \n- While a unit is **prey-marked**, that unit has +3\" **detection range**. \n\nFriendly **GHOSTKEEL BATTLESUIT/PATHFINDER TEAM/STEALTH BATTLESUITS** units have the following ability: \n**Localised Stealth Projectors (Aura):** When a friendly **KROOT/VESPID STINGWINGS** unit within 9\" of this unit has shot, those attacks do not prevent that unit from being hidden. \n\nThis **detachment** has the **AUXILIARIES** tag and cannot be taken with another **AUXILIARIES** **detachment**.",
                 "hidden": false
               }
             ]

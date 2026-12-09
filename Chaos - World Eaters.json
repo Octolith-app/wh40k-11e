@@ -5169,7 +5169,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D6"}]
           },
           {"name": "Deep Strike", "id": "77d5-5b00-c4ca-a7b6", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Blessings of Khorne", "id": "392b-d21e-7a78-16d5", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "392b-d21e-7a78-16d5", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "Strategic Commander", "id": "9611-3147-097d-2215", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -5723,7 +5724,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "6\""}]
           },
           {"name": "Blessings of Khorne", "id": "5894-1c7e-9336-2c96", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
-          {"name": "Deep Strike", "id": "7076-b0da-b51c-1a6c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"}
+          {"name": "Deep Strike", "id": "7076-b0da-b51c-1a6c", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
+          {"name": "Strategic Commander", "id": "6e0d-be9c-6ee3-f1a9", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -6058,7 +6060,8 @@
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
-          {"name": "Blessings of Khorne", "id": "fe1b-14fd-b42f-2bbf", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "fe1b-14fd-b42f-2bbf", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "Strategic Commander", "id": "2ef2-8566-8e84-0a50", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -6258,7 +6261,7 @@
             ]
           },
           {
-            "name": "Direct the Slaughter",
+            "name": "Tactical Leader",
             "id": "e9b7-b101-3b05-2a0e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -6266,7 +6269,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one model from your army with this ability can use it when a friendly ^^**World Eaters^^** unit within 12\" of this model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6494,7 +6497,8 @@
             "modifiers": [{"field": "name", "type": "append", "value": "D3"}]
           },
           {"name": "Deep Strike", "id": "a436-293f-75c6-65dc", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Blessings of Khorne", "id": "41de-78e-b9aa-66f1", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "41de-78e-b9aa-66f1", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "Strategic Commander", "id": "cb3b-5d00-fd88-1104", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -6956,7 +6960,8 @@
         ],
         "infoLinks": [
           {"name": "Leader", "id": "4f5c-e2fe-23b9-e4b4", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Blessings of Khorne", "id": "87e8-46cb-9300-fc4", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"}
+          {"name": "Blessings of Khorne", "id": "87e8-46cb-9300-fc4", "hidden": false, "targetId": "e68b-b42f-6f7c-4670", "type": "rule"},
+          {"name": "Strategic Commander", "id": "bd68-65cf-efdf-bdce", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -15147,7 +15152,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent's Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model; this model can then either:\n- Shoot at that unit, but only if it is an eligible target.\n- Declare a charge against that unit (note that even if this charge is successful, this model does not receive any Charge bonus this turn).",
+                "$text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up on the battlefield within 12\" of this model this phase; this model can then either: \n- Shoot at that unit, but only if it is an eligible target. \n- Declare a charge. This unit must end that charge move engaged with the enemy unit you selected.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18426,7 +18431,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your opponent's Movement phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 8\" of this model, any units embarked within it can disembark.",
+                "$text": "In your opponent's Movement phase, when an enemy unit ends a move within 8\" of this model, units embarked within this model can make a **disembark move** using the **rapid disembark mode**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

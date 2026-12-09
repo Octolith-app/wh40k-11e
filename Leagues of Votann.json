@@ -639,7 +639,7 @@
                   {
                     "name": "Assailed From Every Angle",
                     "id": "bbb9-77f9-7c5f-a964",
-                    "description": "^^**Leagues of Votann^^** units from your army have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+                    "description": "Friendly **HERNKYN** units have the following ability: \n**Guerrilla Adepts:** In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**: \n- Friendly **LEAGUES OF VOTANN** units’ ranged attacks that target an **assailed** enemy unit have **[IGNORES COVER]**.",
                     "hidden": false
                   }
                 ]
@@ -684,7 +684,7 @@
                   {
                     "name": "Optimal Application",
                     "id": "3557-568d-4745-af79",
-                    "description": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more ^^**Iron-Master^^** and/or ^^**Memnyr Strategist^^** models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a ^^**Brôkhyr, Ironkin Steeljacks^^** or ^^**Arkanyst Evaluator^^** unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                    "description": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone. \n- Friendly **BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR** units’ attacks can re-roll **hit rolls** of 1. \n- In your Shooting phase, when a friendly **LEAGUES OF VOTANN** unit is **selected to shoot**, you can spend 1YP. If you do, that unit’s attacks can re-roll **hit rolls** of 1.",
                     "hidden": false
                   }
                 ]
@@ -977,7 +977,8 @@
         "infoLinks": [
           {"name": "Leader", "id": "79d3-b005-92f2-a0e0", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Prioritised Efficiency", "id": "fabe-a7e6-dff1-f548", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
-          {"name": "Guerrilla Adepts", "id": "2fba-7a57-ee61-474b", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
+          {"name": "Guerrilla Adepts", "id": "2fba-7a57-ee61-474b", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
+          {"name": "Strategic Commander", "id": "0042-6a47-6ac5-19fa", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -1020,7 +1021,7 @@
             "characteristics": [{"name": "Description", "$text": "This model can be attached to the following units: EINHYR HEARTHGUARD, HEARTHKYN WARRIORS", "typeId": "9b8f-694b-e5e-b573"}]
           },
           {
-            "name": "Grim Efficiency",
+            "name": "Tactical Leader",
             "id": "d3b8-a9b6-d4ff-013e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -1028,7 +1029,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, when a friendly ^^**Leagues of Votann**^^ unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "(Once per battle round, per army): When you target this unit with a **core stratagem**, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3091,7 +3092,8 @@
         "infoLinks": [
           {"name": "Prioritised Efficiency", "id": "9255-8508-8525-ab6e", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
           {"name": "Leader", "id": "20d5-8358-15be-4342", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Guerrilla Adepts", "id": "87b0-5aae-bcd9-f0b9", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
+          {"name": "Guerrilla Adepts", "id": "87b0-5aae-bcd9-f0b9", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
+          {"name": "Strategic Commander", "id": "b978-365e-1886-f5e0", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
@@ -13026,7 +13028,8 @@
           {"name": "Lone Operative", "id": "6ddf-b57b-bd3f-78bc", "hidden": false, "targetId": "a8a0-8fe7-898-e0f3", "type": "rule"},
           {"name": "Stealth", "id": "f7c9-f184-642c-5a2b", "hidden": false, "targetId": "bec5-4288-34a6-ccfa", "type": "rule"},
           {"name": "Prioritised Efficiency", "id": "5511-9c37-6e81-d2a0", "hidden": false, "targetId": "351a-a702-9080-7f08", "type": "rule"},
-          {"name": "Guerrilla Adepts", "id": "4bfd-e542-fd71-1fb3", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"}
+          {"name": "Guerrilla Adepts", "id": "4bfd-e542-fd71-1fb3", "hidden": false, "targetId": "3ec4-7c77-e372-884e", "type": "profile"},
+          {"name": "Strategic Commander", "id": "a159-a313-1de3-7919", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "profiles": [
           {
@@ -17850,7 +17853,8 @@
             "targetId": "9bf4-280f-bbe2-6fbb",
             "type": "rule",
             "modifiers": [{"field": "name", "type": "append", "value": "4+"}]
-          }
+          },
+          {"name": "Strategic Commander", "id": "c32c-7713-8e21-2595", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifiers": [
           {
@@ -18479,7 +18483,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed unit hit by one or more of those attacks (to a maximum of 3YP).",
+                    "$text": "**LEAGUES OF VOTANN** model only. While your army is in Hostile Acquisition, this unit’s ranged attacks have **[ASSAULT]**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -18563,7 +18567,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after this model has shot, select one ^^**Monster^^** or ^^**Vehicle^^** unit hit by one or more of those attacks; until the start of your next Shooting phase, that model is pinned.",
+                    "$text": "**LEAGUES OF VOTANN** model only. In your Shooting phase, after the bearer’s unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -19172,7 +19176,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy ^^**Monster^^** or ^^**Vehicle**^^ unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                    "$text": "**LEAGUES OF VOTANN** model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase: \n- While a unit is **suppressed**, that unit has -1 to **hit rolls**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -19262,7 +19266,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+                    "$text": "**IRON-MASTER/MEMNYR STRATEGIST** model only. This unit’s ranged attacks have **[IGNORES COVER]**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
