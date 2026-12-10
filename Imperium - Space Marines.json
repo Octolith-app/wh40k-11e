@@ -60843,7 +60843,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more attacks made with its twin macro-accelerator cannon this phase. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by this model's Twin Macro-accelerator Cannon weapon. That enemy unit is suppressed until the start of your next turn:\n- While a unit is suppressed, that unit's attacks have -1 to hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

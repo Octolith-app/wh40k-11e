@@ -17900,7 +17900,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can target this model's unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                "$text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

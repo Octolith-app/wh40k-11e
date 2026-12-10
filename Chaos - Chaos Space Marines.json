@@ -39942,7 +39942,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your opponent's Shooting phase, each time an enemy unit has shot, if any models from this unit were destroyed as a result of those attacks, this unit can make a Blood Surge move. To do so, roll one D6 and add 2 to the roll: models in this unit move a number of inches up to this result, but this unit must finish that move as close as possible to the closest enemy unit (excluding ^^**Aircraft^^**). When doing so, those models can be moved within Engagement Range of that enemy unit. This unit cannot make a Blood Surge move while it is Battle-shocked or within Engagement Range of one or more enemy units, and can only make one Blood Surge move per phase.",
+                "$text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6+2\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -64206,7 +64206,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit declares a Charge that targets one or more units that are within range of one or more objective markers, you can re-roll the Charge roll.",
+                "$text": "When this unit declares a charge, if an enemy unit within range of an objective is within 12\" of this unit, you can use this ability. If you do:\n- This unit can re-roll that charge roll.\n- This unit must end that charge move engaged with one or more of those enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
