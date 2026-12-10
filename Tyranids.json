@@ -9198,6 +9198,15 @@
             "sortIndex": 1,
             "targetId": "2fa5-0a8d-013e-fc12",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Enhancements - Upgrades",
+            "id": "a6c2-58e1-f09b-3d47",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "9208-f62b-e38e-721e",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
