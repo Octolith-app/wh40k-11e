@@ -5732,7 +5732,8 @@
         "infoLinks": [
           {"name": "Shadow in the Warp", "id": "9fc3-bae9-df73-3fbd", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "2fab-d80f-4e83-580c", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Leader", "id": "eade-4d84-9bdd-71c8", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"}
+          {"name": "Leader", "id": "eade-4d84-9bdd-71c8", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
+          {"name": "Strategic Commander", "id": "5f1c-7a2e-93b4-d0c6", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [
           {
