@@ -88,7 +88,7 @@
       {"name": "Troupe", "id": "a5-22c1-1cfa-4992", "hidden": false, "import": true, "targetId": "dac1-6a7f-a06a-82cf", "type": "selectionEntry"},
       {"name": "Troupe Master", "id": "7761-8028-1bf8-3dd7", "hidden": false, "import": true, "targetId": "dada-b81b-37bd-1f3b", "type": "selectionEntry"},
       {"name": "Voidweaver", "id": "564c-f5b6-f456-c7c2", "hidden": false, "import": true, "targetId": "e011-d99d-f0de-5289", "type": "selectionEntry"},
-      {"name": "Vypers", "id": "860c-99de-5711-8c0", "hidden": false, "import": true, "targetId": "814d-56c9-78fe-2123", "type": "selectionEntry"},
+      {"name": "Vyper", "id": "860c-99de-5711-8c0", "hidden": false, "import": true, "targetId": "814d-56c9-78fe-2123", "type": "selectionEntry"},
       {"name": "War Walkers", "id": "12a5-37d7-300e-2173", "hidden": false, "import": true, "targetId": "bcec-dc54-9242-4e13", "type": "selectionEntry"},
       {
         "name": "Warlock",

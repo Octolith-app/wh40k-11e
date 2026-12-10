@@ -59284,6 +59284,16 @@
                     "sortIndex": 5,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "a077-e1c9-f8f0-d38",
+                    "childName": "Fortis Kill Team",
+                    "field": "selections",
+                    "scope": "self",
+                    "shared": true,
+                    "sortIndex": 12,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
