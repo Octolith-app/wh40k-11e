@@ -4274,7 +4274,7 @@
           },
           {"name": "Damaged: 1-4 Wounds Remaining", "id": "26c6-e1c5-92d6-34bd", "hidden": false, "targetId": "abf6-e340-d8e8-5486", "type": "profile"},
           {"name": "Gate of Infinity", "id": "2094-53e6-f1d8-82fc", "hidden": false, "targetId": "6a5e-1316-2d87-93c5", "type": "rule"},
-          {"name": "Warrior Strategist", "id": "ddc4-b362-78bd-b163", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
+          {"name": "Tactical Leader", "id": "ddc4-b362-78bd-b163", "hidden": false, "targetId": "cb03-8115-df85-19ac", "type": "profile"},
           {"name": "Strategic Commander", "id": "8dc4-92ae-040e-6463", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [

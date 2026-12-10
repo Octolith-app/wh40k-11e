@@ -346,7 +346,7 @@
           {"name": "Deep Strike", "id": "b12e-7b6d-4af8-4757", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Shadow in the Warp", "id": "d052-102a-fd71-ef99", "hidden": false, "targetId": "395b-a159-b293-27aa", "type": "rule"},
           {"name": "Synapse", "id": "52e5-4e0d-4d0e-572c", "hidden": false, "targetId": "86aa-437f-260b-5cad", "type": "rule"},
-          {"name": "Will of the Hive Mind", "id": "edb4-b975-82dc-c551", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"},
+          {"name": "Tactical Leader", "id": "edb4-b975-82dc-c551", "hidden": false, "targetId": "13-98c1-d481-eb95", "type": "profile"},
           {"name": "Strategic Commander", "id": "22cf-9651-ff88-a127", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
         "modifierGroups": [

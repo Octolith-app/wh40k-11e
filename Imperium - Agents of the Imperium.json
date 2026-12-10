@@ -16153,8 +16153,8 @@
                           {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
                           {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
                           {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                          {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-                          {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                          {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                          {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                           {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                           {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
                         ]
@@ -27614,6 +27614,7 @@
         ],
         "categoryLinks": [
           {"name": "Character", "id": "8cfd-1565-74e8-7e80", "hidden": false, "primary": true, "targetId": "9cfd-1c32-585f-7d5c"},
+          {"name": "Captain", "id": "a9c1-4d2e-77b0-51f3", "hidden": false, "primary": false, "targetId": "2d7f-1892-2fd0-e29c"},
           {"name": "Infantry", "id": "72bf-146e-a6b6-b9e7", "hidden": false, "primary": false, "targetId": "cf47-a0d7-7207-29dc"},
           {"name": "Imperium", "id": "cd9e-b3b9-6629-4039", "hidden": false, "primary": false, "targetId": "aff3-d6a3-2a95-9dc"},
           {"name": "Faction: Agents of the Imperium", "id": "a795-768b-e85a-d34a", "hidden": false, "primary": false, "targetId": "5128-90b-e4a5-dcbd"},

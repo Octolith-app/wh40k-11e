@@ -15969,7 +15969,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Space Wolves Vehicle model within 3\" of this model:\n- That ^^**Vehicle**^^ model **heals** D3 wounds.\n- That ^^**Vehicle**^^ model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.\n\nYou cannot select the same ^^**Vehicle**^^ model for this ability more than once per phase.",
+                "$text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly ^^**Adeptus Astartes Vehicle**^^ model within 3\" of this model:\n- That ^^**Vehicle**^^ model **heals** D3 wounds.\n- That ^^**Vehicle**^^ model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.\n\nYou cannot select the same ^^**Vehicle**^^ model for this ability more than once per phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

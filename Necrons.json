@@ -24097,7 +24097,7 @@
         "infoLinks": [
           {"name": "Detachment Rules", "id": "7245-1194-8609-4339", "hidden": false, "targetId": "4ee-d749-4ddc-323d", "type": "infoGroup"},
           {"name": "Reanimation Protocols", "id": "f542-a8af-c9f7-5eda", "hidden": false, "targetId": "a511-d9ca-17d0-42c5", "type": "rule"},
-          {"name": "My Will Be Done", "id": "5b03-dbbd-8e81-2ce4", "hidden": false, "targetId": "95f2-8c65-7342-354d", "type": "profile"},
+          {"name": "Tactical Leader", "id": "5b03-dbbd-8e81-2ce4", "hidden": false, "targetId": "95f2-8c65-7342-354d", "type": "profile"},
           {
             "name": "Leader",
             "id": "2fb0-894f-7e5b-534a",

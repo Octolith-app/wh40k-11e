@@ -16473,7 +16473,7 @@
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
-            "characteristics": [{"name": "Description", "$text": "- This unit has +1 OC.\n- This unit can ignore modifiers to this unit's Ld.", "typeId": "9b8f-694b-e5e-b573"}]
+            "characteristics": [{"name": "Description", "$text": "This unit has +1 OC.", "typeId": "9b8f-694b-e5e-b573"}]
           }
         ]
       },

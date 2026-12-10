@@ -11729,7 +11729,7 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Twin stranglethorn cannon",
+                    "name": "Stranglethorn cannon",
                     "id": "109b-84f8-daf5-a67f",
                     "hidden": false,
                     "import": true,
@@ -11743,7 +11743,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Twin stranglethorn cannon",
+                        "name": "Stranglethorn cannon",
                         "id": "a72d-c8af-581e-dbbb",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -11761,7 +11761,7 @@
                     ]
                   },
                   {
-                    "name": "Twin heavy venom cannon",
+                    "name": "Heavy venom cannon",
                     "id": "1b79-a02e-5101-25f9",
                     "hidden": false,
                     "import": true,
@@ -11776,7 +11776,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Twin heavy venom cannon",
+                        "name": "Heavy venom cannon",
                         "id": "c2e1-bb76-49dc-acaf",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",

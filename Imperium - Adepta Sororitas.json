@@ -16662,7 +16662,7 @@
         "infoLinks": [
           {"name": "Acts of Faith", "id": "fee8-4d6e-860e-0c42", "hidden": false, "targetId": "7ef7-dca6-e2ea-ecc8", "type": "rule"},
           {"name": "Deep Strike", "id": "c0cc-38c1-6f8c-a17e", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Sacred Command", "id": "6180-19b4-15bc-d4fa", "hidden": false, "targetId": "e8c6-0df9-48c0-7c29", "type": "profile"},
+          {"name": "Tactical Leader", "id": "6180-19b4-15bc-d4fa", "hidden": false, "targetId": "e8c6-0df9-48c0-7c29", "type": "profile"},
           {"name": "Condemnatory Psalms", "id": "90af-7fe6-5c73-7189", "hidden": false, "targetId": "fae1-d802-ca71-8a55", "type": "profile"},
           {"name": "Leader", "id": "9d0c-235c-dc41-c696", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Strategic Commander", "id": "4e7c-d58a-a943-eea1", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
@@ -21981,8 +21981,8 @@
                   {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
                   {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
                   {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-                  {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-                  {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+                  {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+                  {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
                   {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
                   {"name": "Keywords", "$text": "Anti-Infantry 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
                 ]

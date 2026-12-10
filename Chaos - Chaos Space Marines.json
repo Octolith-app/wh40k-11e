@@ -11950,7 +11950,7 @@
         "infoLinks": [
           {"name": "Dark Pacts", "id": "8500-31ac-62a2-29a8", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Leader", "id": "46ad-c129-5ed9-7d01", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
-          {"name": "Lord of Chaos", "id": "212c-24f1-8f4-68f3", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
+          {"name": "Tactical Leader", "id": "212c-24f1-8f4-68f3", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
           {"name": "Deep Strike", "id": "9c6e-4893-75b5-b422", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
           {"name": "Strategic Commander", "id": "0f7c-6cdd-9664-06f2", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
@@ -26600,6 +26600,16 @@
               {"name": "AP", "$text": "0", "typeId": "41a0-1301-112a-e2f2"},
               {"name": "D", "$text": "1", "typeId": "3254-9fe6-d824-513e"},
               {"name": "Keywords", "typeId": "893f-9000-ccf7-648e"}
+            ],
+            "modifiers": [
+              {
+                "field": "ab33-d393-96ce-ccba",
+                "type": "set",
+                "value": "5",
+                "conditions": [
+                  {"childId": "f666-1f5d-0c20-06c1", "childName": "Nemesis Claw", "field": "selections", "includeChildSelections": false, "scope": "ancestor", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
             ]
           }
         ]
@@ -57602,7 +57612,7 @@
         "infoLinks": [
           {"name": "Leader", "id": "56d6-1960-9a11-e9cf", "hidden": false, "targetId": "b4dd-3e1f-41cb-218f", "type": "rule"},
           {"name": "Deep Strike", "id": "c78c-c561-348a-c6e8", "hidden": false, "targetId": "7cb5-dd6b-dd87-ad3b", "type": "rule"},
-          {"name": "Lord of Chaos", "id": "7487-5b8-e9a0-cbad", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
+          {"name": "Tactical Leader", "id": "7487-5b8-e9a0-cbad", "hidden": false, "targetId": "73e9-284e-fd62-4056", "type": "profile"},
           {"name": "Dark Pacts", "id": "cfd3-2a58-ef1a-f1ba", "hidden": false, "targetId": "fd69-68cc-5d63-c84d", "type": "rule"},
           {"name": "Strategic Commander", "id": "af1c-fef1-39b5-7f4b", "hidden": false, "targetId": "7184-bf19-9c29-7947", "type": "rule"}
         ],
@@ -67885,8 +67895,8 @@
               {"name": "Range", "$text": "24\"", "typeId": "9896-9419-16a1-92fc"},
               {"name": "A", "$text": "1", "typeId": "3bb-c35f-f54-fb08"},
               {"name": "BS", "$text": "4+", "typeId": "94d-8a98-cf90-183e"},
-              {"name": "S", "$text": "4", "typeId": "2229-f494-25db-c5d3"},
-              {"name": "AP", "$text": "0", "typeId": "9ead-8a10-520-de15"},
+              {"name": "S", "$text": "5", "typeId": "2229-f494-25db-c5d3"},
+              {"name": "AP", "$text": "-1", "typeId": "9ead-8a10-520-de15"},
               {"name": "D", "$text": "1", "typeId": "a354-c1c8-a745-f9e3"},
               {"name": "Keywords", "$text": "Anti-INFANTRY 4+, Devastating Wounds, Rapid Fire 1", "typeId": "7f1b-8591-2fcf-d01c"}
             ]

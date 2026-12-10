@@ -1145,11 +1145,11 @@
                     "constraints": [{"id": "6661-fcdc-f653-97fa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 11}],
                     "entryLinks": [
                       {
-                        "name": "Close combat weapon",
+                        "name": "Knives and Fists",
                         "id": "7296-c7ab-7009-a29a",
                         "hidden": false,
                         "import": true,
-                        "targetId": "6c7d-af5b-482-6fbe",
+                        "targetId": "b552-e2fb-4634-b098",
                         "type": "selectionEntry",
                         "constraints": [
                           {"id": "af76-815b-397a-d2e4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -1351,11 +1351,11 @@
                         ],
                         "entryLinks": [
                           {
-                            "name": "Close combat weapon",
+                            "name": "Knives and Fists",
                             "id": "5aca-4274-fe47-302d",
                             "hidden": false,
                             "import": true,
-                            "targetId": "6c7d-af5b-482-6fbe",
+                            "targetId": "b552-e2fb-4634-b098",
                             "type": "selectionEntry",
                             "constraints": [
                               {"id": "af76-815b-397a-d2e4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
